@@ -149,7 +149,7 @@ document.querySelectorAll('a, button').forEach((element) => {
 });
 
 if (!prefersReducedMotion) {
-  document.querySelectorAll('.project-card, .panel, .feature-card').forEach((card) => {
+  document.querySelectorAll('.project-card, .panel, .feature-card, .certification-card').forEach((card) => {
     card.addEventListener('pointermove', (event) => {
       const bounds = card.getBoundingClientRect();
       const x = (event.clientX - bounds.left) / bounds.width - 0.5;
