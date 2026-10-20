@@ -16,15 +16,16 @@ Data Scientist · Machine Learning Engineer · Generative AI Developer
 
 This is the personal portfolio of **Meesam Raza**, focused on practical machine learning, generative AI, and data products. The site presents selected work, technical strengths, professional experience, and ways to connect in a responsive single-page experience.
 
-The visual language is inspired by a quiet AI lab: dark surfaces, cyan signal lines, precise typography, and a static cinematic hero that keeps the work readable.
+The visual language pairs precise typography with a violet, coral, and lilac palette, soft animated color, and responsive project cards. Custom project illustrations are original portfolio artwork—not stock photos or claimed product screenshots.
 
 ## What is inside
 
 - Professional hero with local animated portrait asset (`profile.gif`)
 - About section with location and focus areas
 - Technical skills across ML, NLP, GenAI, data, and deployment
-- Featured Sales Signal regression demo
-- Air Quality Index prediction showcase
+- ClimaTwin AI climate-screening app as the portfolio's only live project
+- Source-only showcases for Sales Signal and Air Quality Index Prediction
+- Custom visual illustrations for climate screening, sales prediction, AQI, forecasting, and analytics projects
 - Project cards for forecasting and analytics work
 - Experience timeline and measurable impact
 - Contact form with success feedback
@@ -35,10 +36,13 @@ The visual language is inspired by a quiet AI lab: dark surfaces, cyan signal li
 
 | Project | Focus | Stack |
 | --- | --- | --- |
+| [ClimaTwin AI](https://climatwinai.vercel.app/) · [Source](https://github.com/meesam331/ClimaTwinAI) | Climate screening for Pakistani buildings | React, Flask, NASA POWER, Groq |
 | [Sales Signal](https://github.com/meesam331/sales_prediction_app) | Explainable advertising-to-sales prediction | Flask, Regression, JSON API |
-| Air Quality Index Prediction | Environmental regression and real-time inference | Streamlit, XGBoost, Random Forest |
+| Air Quality Index Prediction | Environmental regression and inference showcase | Streamlit, XGBoost, Random Forest |
 | Next-Day Stock Price Prediction | Time-series forecasting evaluated with RMSE and MAE | Python, Scikit-learn |
 | Unemployment in Pakistan | Regional macroeconomic trend analysis | Pandas, Seaborn, Data Analytics |
+
+ClimaTwin AI is the only project linked as a live app. Other portfolio projects are presented as source links or showcases, not live deployments.
 
 ## Built with
 
@@ -64,6 +68,7 @@ Portfolio/
 ├── styles.css      # Visual system, responsive layout, and hero treatment
 ├── script.js       # Navigation, counters, sound control, and interactions
 ├── profile.gif     # Local animated profile portrait
+├── assets/         # Original project illustrations used in project cards
 └── README.md       # Project documentation
 ```
 

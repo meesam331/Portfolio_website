@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="55" y1="20" x2="860" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8D7FF"/><stop offset="1" stop-color="#B7B4FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="180" y1="391" x2="802" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6750CF"/><stop offset="1" stop-color="#EF6B86"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v560H0z"/>
+  <circle cx="823" cy="59" r="190" fill="#FFFFFF" fill-opacity=".24"/>
+  <rect x="43" y="38" width="874" height="484" rx="25" fill="#FAF8FF" stroke="#FFFFFF" stroke-opacity=".75"/>
+  <path d="M43 109h874" stroke="#E3DDF1"/>
+  <rect x="77" y="64" width="31" height="31" rx="10" fill="#7055D6"/>
+  <path d="M83 84h5l4-9 6 13 4-8h5" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="121" y="85" fill="#29203C" font-family="Arial,sans-serif" font-size="19" font-weight="700">Next-Day Forecast</text>
+  <text x="754" y="82" fill="#857B98" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">VISUAL CONCEPT</text>
+  <text x="83" y="158" fill="#776D8C" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">TIME-SERIES MODEL · MARKET SIGNAL</text>
+  <rect x="82" y="183" width="796" height="282" rx="18" fill="#F1ECFA"/>
+  <text x="113" y="226" fill="#807790" font-family="Arial,sans-serif" font-size="13">PREDICTED CLOSE</text>
+  <text x="113" y="281" fill="#2B2043" font-family="Arial,sans-serif" font-size="46" font-weight="700">$184.26</text>
+  <rect x="700" y="210" width="142" height="36" rx="18" fill="#E5DDF8"/>
+  <text x="722" y="233" fill="#654BBE" font-family="Arial,sans-serif" font-size="12" font-weight="700">NEXT SESSION</text>
+  <path d="M115 385h727M115 344h727M115 303h727" stroke="#E1DAED"/>
+  <path d="m128 371 81-26 74 9 73-53 71 18 81-54 69 23 79-45 87-38" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m763 205 0 165" stroke="#EF6B86" stroke-opacity=".4" stroke-dasharray="5 6"/>
+  <circle cx="763" cy="243" r="7" fill="#EF6B86" stroke="#FFF" stroke-width="3"/>
+  <text x="115" y="424" fill="#857B98" font-family="Arial,sans-serif" font-size="12">HISTORICAL PRICE</text>
+  <text x="745" y="424" fill="#B84B6A" font-family="Arial,sans-serif" font-size="12">FORECAST</text>
+  <text x="83" y="495" fill="#776D8C" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">EVALUATED WITH RMSE + MAE</text>
+</svg>

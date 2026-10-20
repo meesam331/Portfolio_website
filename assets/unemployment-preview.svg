@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="12" x2="875" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD1BD"/><stop offset="1" stop-color="#E9889C"/>
+    </linearGradient>
+    <linearGradient id="trend" x1="452" y1="366" x2="815" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7051C7"/><stop offset="1" stop-color="#F06983"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v560H0z"/>
+  <circle cx="90" cy="530" r="200" fill="#FFF0E4" fill-opacity=".3"/>
+  <rect x="43" y="38" width="874" height="484" rx="25" fill="#FFF9F5" stroke="#FFFFFF" stroke-opacity=".8"/>
+  <path d="M43 109h874" stroke="#E9D9D9"/>
+  <rect x="77" y="64" width="32" height="32" rx="10" fill="#7150C4"/>
+  <path d="M84 86v-7m8 7V72m8 14v-9" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="122" y="85" fill="#2A2039" font-family="Arial,sans-serif" font-size="19" font-weight="700">Pakistan · Employment Trends</text>
+  <text x="754" y="82" fill="#8A7C8A" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">VISUAL CONCEPT</text>
+  <text x="83" y="158" fill="#7D7185" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">REGIONAL ANALYSIS · 2000—2023</text>
+  <rect x="82" y="183" width="371" height="282" rx="18" fill="#F7F2F8"/>
+  <text x="110" y="222" fill="#51455F" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">REGIONAL PATTERNS</text>
+  <rect x="119" y="248" width="52" height="40" rx="7" fill="#E6C4D4"/><rect x="178" y="248" width="52" height="40" rx="7" fill="#D795AF"/><rect x="237" y="248" width="52" height="40" rx="7" fill="#BD779E"/><rect x="296" y="248" width="52" height="40" rx="7" fill="#E9B6BD"/><rect x="355" y="248" width="52" height="40" rx="7" fill="#A86595"/>
+  <rect x="119" y="295" width="52" height="40" rx="7" fill="#D69DB4"/><rect x="178" y="295" width="52" height="40" rx="7" fill="#EBC9C3"/><rect x="237" y="295" width="52" height="40" rx="7" fill="#A86595"/><rect x="296" y="295" width="52" height="40" rx="7" fill="#D18BA7"/><rect x="355" y="295" width="52" height="40" rx="7" fill="#E2B5C2"/>
+  <rect x="119" y="342" width="52" height="40" rx="7" fill="#A86595"/><rect x="178" y="342" width="52" height="40" rx="7" fill="#D99AB0"/><rect x="237" y="342" width="52" height="40" rx="7" fill="#EBC9C3"/><rect x="296" y="342" width="52" height="40" rx="7" fill="#B9759A"/><rect x="355" y="342" width="52" height="40" rx="7" fill="#D795AF"/>
+  <text x="119" y="414" fill="#8A7C8A" font-family="Arial,sans-serif" font-size="11">LOW</text><rect x="154" y="405" width="155" height="10" rx="5" fill="url(#trend)"/><text x="318" y="414" fill="#8A7C8A" font-family="Arial,sans-serif" font-size="11">HIGH</text>
+  <rect x="476" y="183" width="402" height="282" rx="18" fill="#F7F2F8"/>
+  <text x="505" y="222" fill="#51455F" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">LONG-RANGE TREND</text>
+  <path d="M508 392h335M508 351h335M508 310h335M508 269h335" stroke="#E5DCE7"/>
+  <path d="m519 285 44 20 46-9 43 41 47-22 43 51 45-32 43 18 48-58" stroke="url(#trend)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="565" cy="305" r="5" fill="#7957C9"/><circle cx="699" cy="337" r="5" fill="#A957AD"/><circle cx="831" cy="294" r="5" fill="#F06983"/>
+  <text x="508" y="428" fill="#8A7C8A" font-family="Arial,sans-serif" font-size="12">DATA ANALYSIS · PANDAS · SEABORN</text>
+  <text x="83" y="495" fill="#7D7185" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">MACROECONOMIC DATA STORY</text>
+</svg>

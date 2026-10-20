@@ -179,4 +179,4 @@ contactForm?.addEventListener('submit', (event) => {
   window.setTimeout(() => toast?.classList.add('hidden'), 4000);
 });
 
-setTheme(true);
+setTheme(false);

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="55" y1="0" x2="900" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFBE9B"/><stop offset="1" stop-color="#F16B78"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="180" y1="390" x2="780" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8456E8"/><stop offset="1" stop-color="#D5A8FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v560H0z"/>
+  <circle cx="865" cy="50" r="200" fill="#FFF1D8" fill-opacity=".25"/>
+  <rect x="44" y="39" width="872" height="482" rx="25" fill="#FFF9F5" stroke="#FFFFFF" stroke-opacity=".75"/>
+  <path d="M44 110h872" stroke="#E8D8D8"/>
+  <rect x="75" y="65" width="30" height="30" rx="10" fill="#7852D5"/>
+  <path d="M84 81h12m-6-6v12" stroke="#FFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="119" y="85" fill="#251D38" font-family="Arial,sans-serif" font-size="20" font-weight="700">Sales Signal</text>
+  <text x="754" y="82" fill="#8A8196" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">VISUAL CONCEPT</text>
+  <text x="83" y="159" fill="#685F75" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">ADVERTISING BUDGET → SALES FORECAST</text>
+  <rect x="82" y="183" width="796" height="282" rx="18" fill="#F4F0FC"/>
+  <text x="112" y="225" fill="#7A7188" font-family="Arial,sans-serif" font-size="13">SAMPLE PREDICTION</text>
+  <text x="112" y="282" fill="#261A3E" font-family="Arial,sans-serif" font-size="49" font-weight="700">$18.4k</text>
+  <rect x="701" y="211" width="143" height="37" rx="18" fill="#E5DCF7"/>
+  <circle cx="723" cy="229" r="5" fill="#7956D9"/>
+  <text x="737" y="234" fill="#6445B5" font-family="Arial,sans-serif" font-size="12" font-weight="700">MODEL OUTPUT</text>
+  <path d="M113 387h730M113 348h730M113 309h730" stroke="#E0D9EC"/>
+  <path d="m127 366 93-21 92 8 92-49 93 14 93-67 92 19 93-44" stroke="url(#chart)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="220" cy="345" r="5" fill="#8456E8"/><circle cx="404" cy="304" r="5" fill="#8456E8"/><circle cx="590" cy="237" r="5" fill="#8456E8"/><circle cx="775" cy="193" r="5" fill="#8456E8"/>
+  <text x="115" y="425" fill="#847A91" font-family="Arial,sans-serif" font-size="12">TV</text><text x="315" y="425" fill="#847A91" font-family="Arial,sans-serif" font-size="12">RADIO</text><text x="520" y="425" fill="#847A91" font-family="Arial,sans-serif" font-size="12">NEWSPAPER</text><text x="735" y="425" fill="#847A91" font-family="Arial,sans-serif" font-size="12">PREDICTED</text>
+  <text x="82" y="495" fill="#776C87" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">LINEAR REGRESSION · FLASK API</text>
+</svg>

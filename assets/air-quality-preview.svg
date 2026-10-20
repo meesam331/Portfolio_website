@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="42" y1="10" x2="900" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24143D"/><stop offset=".62" stop-color="#4E3B91"/><stop offset="1" stop-color="#B94E80"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="151" y1="414" x2="849" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFAB91"/><stop offset=".55" stop-color="#D5B1FF"/><stop offset="1" stop-color="#8BE2E0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v560H0z"/>
+  <circle cx="100" cy="50" r="180" fill="#FFAD9D" fill-opacity=".2"/>
+  <circle cx="870" cy="490" r="220" fill="#9478FF" fill-opacity=".25"/>
+  <rect x="43" y="38" width="874" height="484" rx="25" fill="#201A35" fill-opacity=".82" stroke="#FFFFFF" stroke-opacity=".22"/>
+  <path d="M43 109h874" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <circle cx="80" cy="73" r="16" fill="#FFAB91" fill-opacity=".2"/>
+  <path d="M72 75c5-12 10 12 16 0m-16 7c5-12 10 12 16 0" stroke="#FFD0C3" stroke-width="2" stroke-linecap="round"/>
+  <text x="110" y="80" fill="#FFF8F6" font-family="Arial,sans-serif" font-size="19" font-weight="700">Air Quality · Khairpur</text>
+  <text x="754" y="77" fill="#E1D6F4" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">VISUAL CONCEPT</text>
+  <text x="82" y="160" fill="#DBD0EB" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">LOCAL AIR QUALITY MONITOR</text>
+  <rect x="82" y="184" width="252" height="274" rx="18" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <text x="108" y="223" fill="#E4DBF1" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">PREDICTED AQI</text>
+  <circle cx="208" cy="320" r="67" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="13"/>
+  <circle cx="208" cy="320" r="67" stroke="#FFAD91" stroke-width="13" stroke-dasharray="294 421" stroke-linecap="round" transform="rotate(-90 208 320)"/>
+  <text x="208" y="316" fill="#FFF8F6" font-family="Arial,sans-serif" font-size="45" font-weight="700" text-anchor="middle">68</text>
+  <text x="208" y="341" fill="#D7C8ED" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">MODERATE</text>
+  <text x="208" y="421" fill="#D7C8ED" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">MODEL ESTIMATE</text>
+  <rect x="360" y="184" width="515" height="274" rx="18" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <text x="390" y="223" fill="#E4DBF1" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">POLLUTION TREND</text>
+  <path d="M397 393h440M397 351h440M397 309h440M397 267h440" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <path d="m408 366 60-43 61 18 60-27 61 37 60-84 60 26 61-47" stroke="url(#wave)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="468" cy="323" r="5" fill="#FFC8B6"/><circle cx="589" cy="314" r="5" fill="#E4C5FF"/><circle cx="710" cy="267" r="5" fill="#C2E4FF"/><circle cx="831" cy="220" r="5" fill="#A0EAE3"/>
+  <text x="400" y="428" fill="#D7C8ED" font-family="Arial,sans-serif" font-size="12">RANDOM FOREST · XGBOOST</text>
+  <rect x="82" y="477" width="179" height="28" rx="14" fill="#FFAD91" fill-opacity=".16"/>
+  <text x="101" y="496" fill="#FFE2D8" font-family="Arial,sans-serif" font-size="11">ENVIRONMENTAL ML</text>
+</svg>

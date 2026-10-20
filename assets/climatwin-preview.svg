@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="860" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24143D"/>
+      <stop offset=".56" stop-color="#593CC0"/>
+      <stop offset="1" stop-color="#C94B76"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="170" y1="100" x2="780" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7B3D0" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#FF9D7A" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="line" x1="440" y1="390" x2="825" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFAC8D"/>
+      <stop offset="1" stop-color="#FFF0C2"/>
+    </linearGradient>
+    <filter id="blur" x="-100" y="-100" width="1160" height="760" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v560H0z"/>
+  <circle cx="780" cy="116" r="180" fill="#FF9D7A" fill-opacity=".4" filter="url(#blur)"/>
+  <circle cx="146" cy="515" r="155" fill="#8D70FF" fill-opacity=".55" filter="url(#blur)"/>
+  <path d="M0 420c117-76 206-61 310-18 110 45 181 48 278-13 103-65 185-91 372-38v209H0V420Z" fill="url(#glow)" fill-opacity=".22"/>
+  <rect x="45" y="38" width="870" height="484" rx="25" fill="#211638" fill-opacity=".78" stroke="#FFFFFF" stroke-opacity=".25"/>
+  <path d="M45 107h870" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <circle cx="78" cy="73" r="9" fill="#FFAA92"/>
+  <text x="101" y="80" fill="#FFF9F4" font-family="Arial,sans-serif" font-size="19" font-weight="700">clima twin</text>
+  <text x="772" y="78" fill="#EBCBF5" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">VISUAL CONCEPT</text>
+  <text x="83" y="160" fill="#D4C7EB" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">BUILDING CLIMATE REPORT · PAKISTAN</text>
+  <rect x="82" y="185" width="255" height="252" rx="18" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <text x="107" y="222" fill="#F6EFFF" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.4">RESILIENCE SCORE</text>
+  <circle cx="210" cy="313" r="66" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="12"/>
+  <circle cx="210" cy="313" r="66" stroke="#FFAC9E" stroke-width="12" stroke-dasharray="277 415" stroke-linecap="round" transform="rotate(-90 210 313)"/>
+  <text x="210" y="320" fill="#FFF9F4" font-family="Arial,sans-serif" font-size="45" font-weight="700" text-anchor="middle">72</text>
+  <text x="210" y="401" fill="#D4C7EB" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">ISLAMABAD · OUTLOOK 2050</text>
+  <rect x="365" y="185" width="510" height="252" rx="18" fill="#FFFFFF" fill-opacity=".08" stroke="#FFFFFF" stroke-opacity=".15"/>
+  <text x="393" y="222" fill="#F6EFFF" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.4">LOCAL CLIMATE SIGNALS</text>
+  <path d="M401 372h431M401 329h431M401 286h431M401 243h431" stroke="#FFFFFF" stroke-opacity=".13"/>
+  <path d="m410 350 59-31 61 14 59-55 58 22 60-67 62 23 55-40" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="469" cy="319" r="5" fill="#FFE7C2"/><circle cx="590" cy="278" r="5" fill="#FFE7C2"/><circle cx="708" cy="233" r="5" fill="#FFE7C2"/><circle cx="824" cy="216" r="5" fill="#FFE7C2"/>
+  <text x="403" y="412" fill="#D4C7EB" font-family="Arial,sans-serif" font-size="12">SOLAR</text>
+  <text x="535" y="412" fill="#D4C7EB" font-family="Arial,sans-serif" font-size="12">RAINFALL</text>
+  <text x="671" y="412" fill="#D4C7EB" font-family="Arial,sans-serif" font-size="12">HEAT</text>
+  <rect x="83" y="457" width="186" height="34" rx="17" fill="#FFAA92" fill-opacity=".18"/>
+  <circle cx="102" cy="474" r="5" fill="#FFAA92"/>
+  <text x="116" y="479" fill="#FFF2E9" font-family="Arial,sans-serif" font-size="12">NASA + LIVE WEATHER</text>
+</svg>
