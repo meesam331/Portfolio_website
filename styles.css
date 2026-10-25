@@ -40,6 +40,207 @@ body.is-scrolled .site-header{border-color:var(--line);background:rgba(245,247,2
 @media(max-width:800px){.mobile-menu{grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.16,1,.3,1),padding .35s}.mobile-menu.open{grid-template-rows:1fr}.mobile-menu-inner{gap:0}}
 @media(prefers-reduced-motion:reduce){.certification-card,.certification-card:before,.certification-card a svg{transition:none}}
 
+/* ─── 10 Pearls Shine Virtual Internship — Featured Timeline Item ─────────── */
+@keyframes pearls-glow-pulse {
+  0%,100% { box-shadow: 0 0 0 0 rgba(118,80,216,.0), inset 0 0 0 0 rgba(118,80,216,.0); }
+  50%      { box-shadow: 0 0 22px 4px rgba(118,80,216,.18), inset 0 0 18px 0 rgba(255,185,166,.08); }
+}
+@keyframes pearls-dot-ping {
+  0%   { transform: scale(1); opacity: 1; }
+  70%  { transform: scale(2.6); opacity: 0; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes pearls-badge-drop {
+  from { opacity: 0; transform: translateY(-8px) scale(.85); }
+  to   { opacity: 1; transform: translateY(0)   scale(1);   }
+}
+@keyframes pearls-shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+@keyframes pearls-border-travel {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Featured timeline card */
+.timeline-item-featured {
+  position: relative;
+  padding: 1.25rem 1.4rem 1.5rem 2.5rem;
+  margin-left: -1.4rem;
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--panel) 90%, var(--teal));
+  border: 1.5px solid color-mix(in srgb, var(--teal) 35%, var(--line));
+  animation: pearls-glow-pulse 4s ease-in-out infinite;
+  transition: border-color .35s, box-shadow .35s;
+}
+.timeline-item-featured:hover {
+  border-color: var(--teal);
+  box-shadow: 0 .8rem 2rem rgba(118,80,216,.15);
+}
+
+/* Animated dot with ping ring */
+.timeline-dot-featured {
+  border-color: var(--teal) !important;
+  background: var(--teal) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 20%, transparent);
+}
+.timeline-dot-featured::after {
+  content: '';
+  position: absolute;
+  width: .65rem;
+  height: .65rem;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  background: var(--teal);
+  animation: pearls-dot-ping 2.2s cubic-bezier(.16,1,.3,1) infinite;
+}
+
+/* "NEW" badge */
+.timeline-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .18rem .6rem;
+  margin-bottom: .55rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--teal), var(--orange));
+  color: #fff;
+  font: 600 .58rem var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  animation: pearls-badge-drop .6s cubic-bezier(.16,1,.3,1) both;
+  animation-delay: .3s;
+  opacity: 0;
+}
+
+/* Duration line */
+.timeline-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  margin: .25rem 0 .8rem;
+  color: var(--teal);
+  font: 500 .72rem var(--mono);
+}
+.timeline-duration svg { width: .8rem; height: .8rem; color: var(--orange); }
+
+/* Award line */
+.timeline-award {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-top: 1rem;
+  padding: .55rem .9rem;
+  border-radius: .6rem;
+  background: color-mix(in srgb, var(--teal) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--teal) 22%, transparent);
+  color: var(--muted);
+  font: 500 .72rem var(--mono);
+}
+.timeline-award svg { width: .85rem; height: .85rem; color: var(--orange); flex-shrink: 0; }
+
+/* ─── 10 Pearls — Featured Certification Card ──────────────────────────────── */
+.certification-card-featured {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-width: 1.5px;
+  border-color: color-mix(in srgb, var(--teal) 35%, var(--line)) !important;
+  background: color-mix(in srgb, var(--panel) 90%, var(--teal)) !important;
+}
+/* animated gradient border shimmer */
+.certification-card-featured::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(
+    270deg,
+    rgba(118,80,216,.18),
+    rgba(239,113,132,.12),
+    rgba(255,185,166,.15),
+    rgba(118,80,216,.18)
+  );
+  background-size: 300% 300%;
+  animation: pearls-border-travel 6s ease infinite;
+  pointer-events: none;
+}
+
+/* shimmer text on card title */
+.certification-card-featured h3 {
+  background: linear-gradient(
+    90deg,
+    var(--ink) 20%,
+    var(--teal) 50%,
+    var(--ink) 80%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: pearls-shimmer 3.5s linear infinite;
+}
+html.dark .certification-card-featured h3 {
+  background: linear-gradient(
+    90deg,
+    var(--ink) 20%,
+    #c4aeff 50%,
+    var(--ink) 80%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: pearls-shimmer 3.5s linear infinite;
+}
+
+/* NEW badge inside cert card */
+.certification-badge-wrap { margin-bottom: .6rem; }
+.certification-featured-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .18rem .65rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--teal), var(--orange));
+  color: #fff;
+  font: 600 .57rem var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  animation: pearls-badge-drop .55s cubic-bezier(.16,1,.3,1) both;
+  animation-delay: .35s;
+  opacity: 0;
+}
+
+/* issuer row */
+.cert-issuer-row {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-top: auto;
+  padding: .5rem .85rem;
+  border-radius: .55rem;
+  background: color-mix(in srgb, var(--teal) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--teal) 22%, transparent);
+  color: var(--muted);
+  font: 500 .7rem var(--mono);
+  width: 100%;
+}
+.cert-issuer-row svg { width: .85rem; height: .85rem; color: var(--orange); flex-shrink: 0; }
+
+@media(prefers-reduced-motion:reduce) {
+  .timeline-item-featured,
+  .timeline-dot-featured::after,
+  .timeline-badge,
+  .certification-card-featured::after,
+  .certification-card-featured h3,
+  html.dark .certification-card-featured h3,
+  .certification-featured-badge { animation: none; opacity: 1; }
+  .timeline-badge, .certification-featured-badge { opacity: 1; }
+}
+
 /* Violet, coral, and lilac replace the original green portfolio palette. */
 :root{--ink:#251a36;--muted:#746a83;--paper:#faf8ff;--panel:#fff;--line:#e5deef;--lime:#ffb9a6;--teal:#7650d8;--navy:#302044;--orange:#ef7184;--section-bg:#f1ecfa;color-scheme:light}
 html.dark{--ink:#f6efff;--muted:#b7a9c9;--paper:#15111e;--panel:#21192e;--line:#3a3048;--lime:#ffc2a9;--teal:#b8a0ff;--navy:#281d39;--orange:#ff91a0;--section-bg:#1c1627;color-scheme:dark}
