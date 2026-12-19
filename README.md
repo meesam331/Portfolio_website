@@ -46,6 +46,8 @@ Google Advanced Data Analytics · Google IT Automation with Python · Google Pro
 
 This responsive portfolio is built with **React, Vite, and Framer Motion**. It features the supplied profile photo, project filters, animated sections, locally rendered project artwork, experience, skills, certifications, and direct GitHub and LinkedIn links.
 
+Eight project photos are bundled locally from Unsplash and used under the [Unsplash License](https://unsplash.com/license).
+
 ### Run locally
 
 ```bash

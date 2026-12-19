@@ -23,6 +23,8 @@ export const projects = [
     title: "ClimaTwin AI",
     category: "Generative AI",
     art: "climate",
+    image: "/images/climatwin-ai.jpg",
+    imageAlt: "Rows of solar panels beneath a bright, cloud-filled sky",
     summary:
       "A climate-screening platform for Pakistani buildings, combining local weather and NASA climate data with AI-generated recommendations.",
     details:
@@ -38,6 +40,8 @@ export const projects = [
     title: "Financial Query Chatbot",
     category: "Generative AI",
     art: "finance",
+    image: "/images/financial-query.jpg",
+    imageAlt: "Financial analytics and charts displayed on a laptop",
     summary:
       "A prototype for asking questions about 10-K annual reports, built during a GenAI consulting simulation.",
     details:
@@ -49,6 +53,8 @@ export const projects = [
     title: "Sales Signal",
     category: "Machine learning",
     art: "sales",
+    image: "/images/sales-signal.jpg",
+    imageAlt: "A laptop displaying colorful web analytics charts",
     summary:
       "A Flask application with a JSON API that predicts product sales from TV, radio and newspaper advertising budgets.",
     details: "A compact, deployable linear-regression workflow built around three advertising inputs.",
@@ -61,6 +67,8 @@ export const projects = [
     title: "Air Quality Index Prediction",
     category: "Machine learning",
     art: "air",
+    image: "/images/air-quality.jpg",
+    imageAlt: "A busy city avenue framed by tall buildings",
     summary:
       "A regression pipeline for predicting air quality from environmental indicators in Khairpur.",
     details: "Compares Random Forest and XGBoost models in an interactive Streamlit app.",
@@ -71,6 +79,8 @@ export const projects = [
     title: "Next-Day Stock Price Prediction",
     category: "Machine learning",
     art: "stocks",
+    image: "/images/stock-forecast.jpg",
+    imageAlt: "A digital display of stock-market data and price movements",
     summary: "A time-series regression model for forecasting daily stock prices.",
     details: "Evaluates forecast error with RMSE and MAE against observed prices.",
     stack: ["Time series", "scikit-learn", "Pandas"],
@@ -80,6 +90,8 @@ export const projects = [
     title: "Unemployment in Pakistan",
     category: "Analytics",
     art: "employment",
+    image: "/images/employment-data.jpg",
+    imageAlt: "Colleagues collaborating around a laptop",
     summary: "An exploration of more than two decades of regional employment data, from 2000 to 2023.",
     details: "Uses interactive heatmaps and visualizations to surface macroeconomic patterns.",
     stack: ["Pandas", "Seaborn", "Data visualization"],
@@ -94,6 +106,8 @@ export const projects = [
     title: "Car Price Prediction",
     category: "Machine learning",
     art: "cars",
+    image: "/images/car-prices.jpg",
+    imageAlt: "A polished car photographed outdoors",
     summary: "A supervised-learning project for estimating used-car prices.",
     details: "Builds a regression workflow with scikit-learn.",
     stack: ["Regression", "scikit-learn"],
@@ -108,6 +122,8 @@ export const projects = [
     title: "Email Spam Detection",
     category: "Machine learning",
     art: "email",
+    image: "/images/spam-detection.jpg",
+    imageAlt: "A close-up of a glowing electronic circuit board",
     summary: "A natural-language processing project that classifies suspicious email messages.",
     details: "Explores text preprocessing and machine-learning classification.",
     stack: ["NLP", "Classification", "Python"],

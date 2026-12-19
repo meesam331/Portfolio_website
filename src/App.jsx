@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion, useScroll, useSpring } from "framer-motion";
 import PortfolioArt from "./components/PortfolioArt.jsx";
 import profilePhoto from "../profile.gif";
 import {
@@ -31,15 +31,21 @@ function ArrowIcon({ diagonal = false }) {
   );
 }
 
-function SectionHeading({ eyebrow, title, accent, description }) {
+function SectionHeading({ eyebrow, title, accent, description, reducedMotion }) {
   return (
-    <div className="section-heading">
+    <motion.div
+      className="section-heading"
+      initial={reducedMotion ? false : { opacity: 0, y: 22 }}
+      whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.35 }}
+      transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+    >
       <div>
         <p className="eyebrow"><span className="eyebrow-mark" />{eyebrow}</p>
         <h2>{title}<br /><em>{accent}</em></h2>
       </div>
       {description && <p className="section-description">{description}</p>}
-    </div>
+    </motion.div>
   );
 }
 
@@ -55,7 +61,17 @@ function ProjectCard({ project, index, reducedMotion }) {
       layout
     >
       <div className="project-visual">
-        <PortfolioArt scene={project.art} className="project-art" />
+        <img
+          className="project-photo"
+          src={project.image}
+          alt={project.imageAlt}
+          loading="lazy"
+          decoding="async"
+        />
+        <span className="project-scrim" aria-hidden="true" />
+        <div className="project-art-frame" aria-hidden="true">
+          <PortfolioArt scene={project.art} className="project-art" />
+        </div>
         <span className="project-index">0{index + 1}</span>
         <span className="project-type">{project.category}</span>
       </div>
@@ -90,6 +106,8 @@ export default function App() {
   const [activeFilter, setActiveFilter] = useState("All work");
   const [menuOpen, setMenuOpen] = useState(false);
   const reducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll();
+  const springProgress = useSpring(scrollYProgress, { stiffness: 120, damping: 30, restDelta: 0.001 });
   const visibleProjects = activeFilter === "All work"
     ? projects
     : projects.filter((project) => project.category === activeFilter);
@@ -100,6 +118,11 @@ export default function App() {
 
   return (
     <div className="portfolio-shell">
+      <motion.div
+        className="scroll-progress"
+        style={{ scaleX: reducedMotion ? scrollYProgress : springProgress }}
+        aria-hidden="true"
+      />
       <header className="site-header">
         <a className="brand" href="#top" onClick={closeMenu} aria-label="Meesam Raza home">
           <span className="brand-mark">MR<span>.</span></span>
@@ -230,6 +253,7 @@ export default function App() {
             title="Ideas, data,"
             accent="in the real world."
             description="A selection of machine-learning, GenAI and analytics projects — from the first clean dataset to the final deployed app."
+            reducedMotion={reducedMotion}
           />
           <div className="work-toolbar">
             <div className="filter-list" aria-label="Filter projects">
@@ -260,6 +284,7 @@ export default function App() {
             title="Built through"
             accent="curiosity & practice."
             description="Remote internships and virtual programs where I turned concepts into tested, evaluated work."
+            reducedMotion={reducedMotion}
           />
           <div className="experience-layout">
             <div className="timeline">
@@ -297,6 +322,7 @@ export default function App() {
             title="The right tool"
             accent="for the right problem."
             description="A practical stack spanning data preparation, model development, language-model applications and deployment."
+            reducedMotion={reducedMotion}
           />
           <div className="toolkit-grid">
             {skillGroups.map((group, index) => (
@@ -317,16 +343,29 @@ export default function App() {
         </section>
 
         <section className="credentials-section section-pad">
-          <div className="credentials-heading">
+          <motion.div
+            className="credentials-heading"
+            initial={reducedMotion ? false : { opacity: 0, y: 22 }}
+            whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.35 }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+          >
             <div>
               <p className="eyebrow"><span className="eyebrow-mark" />Continued learning</p>
               <h2>Grounded in<br /><em>the fundamentals.</em></h2>
             </div>
             <p>Certifications and focused study keep the work current, practical and well evaluated.</p>
-          </div>
+          </motion.div>
           <div className="credential-list">
             {certifications.map((certificate, index) => (
-              <div className="credential-row" key={certificate.name}>
+              <motion.div
+                className="credential-row"
+                key={certificate.name}
+                initial={reducedMotion ? false : { opacity: 0, x: -14 }}
+                whileInView={reducedMotion ? undefined : { opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.65 }}
+                transition={{ duration: 0.42, delay: (index % 4) * 0.06 }}
+              >
                 <span className="credential-index">0{index + 1}</span>
                 <div><strong>{certificate.name}</strong><span>{certificate.issuer}</span></div>
                 <span className="credential-date">{certificate.date || "Certified"}</span>
@@ -335,14 +374,20 @@ export default function App() {
                     <ArrowIcon diagonal />
                   </a>
                 ) : <span className="credential-static" aria-hidden="true">↗</span>}
-              </div>
+              </motion.div>
             ))}
           </div>
         </section>
 
         <section className="contact-section" id="contact">
           <div className="contact-orb" aria-hidden="true"><PortfolioArt scene="workflow" className="contact-art" /></div>
-          <div className="contact-content">
+          <motion.div
+            className="contact-content"
+            initial={reducedMotion ? false : { opacity: 0, y: 24 }}
+            whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.35 }}
+            transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+          >
             <p className="eyebrow"><span className="eyebrow-mark" />Open to what&apos;s next</p>
             <h2>Have a good<br /><em>problem to solve?</em></h2>
             <p className="contact-copy">
@@ -356,7 +401,7 @@ export default function App() {
               <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowIcon diagonal /></a>
               <a href={profile.resume} download>Download résumé <ArrowIcon diagonal /></a>
             </div>
-          </div>
+          </motion.div>
           <span className="contact-coordinate">KHAIRPUR · SINDH · PK</span>
         </section>
       </main>
