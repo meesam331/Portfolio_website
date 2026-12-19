@@ -1,159 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meesam Raza | Data Science & AI Portfolio</title>
-    <meta name="description" content="Portfolio of Meesam Raza — Data Scientist, ML Engineer, and Generative AI Developer." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="styles.css" />
+    <meta
+      name="description"
+      content="Meesam Raza is a data scientist and generative AI developer building predictive models, RAG systems and deployed data applications."
+    />
+    <meta name="theme-color" content="#0a0f15" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Meesam Raza — Data Scientist &amp; GenAI Developer</title>
   </head>
   <body>
-    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <nav class="nav-shell" aria-label="Primary navigation">
-        <a class="brand" href="#top" aria-label="Meesam Raza home">MR<span>.</span></a>
-        <div id="nav-menu" class="nav-links">
-          <a class="nav-link" href="#about">About</a>
-          <a class="nav-link" href="#skills">Skills</a>
-          <a class="nav-link" href="#projects">Projects</a>
-          <a class="nav-link" href="#stats">Impact</a>
-          <a class="nav-link" href="#experience">Experience</a>
-          <a class="nav-link" href="#certifications">Certifications</a>
-          <a class="nav-link" href="#contact">Contact</a>
-        </div>
-        <div class="nav-actions">
-          <button id="menu-toggle" class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
-            <i data-lucide="menu"></i>
-          </button>
-          <button id="theme-toggle" class="icon-button" type="button" aria-label="Toggle theme" title="Toggle theme">
-            <i data-lucide="sun"></i>
-          </button>
-        </div>
-      </nav>
-      <div id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
-        <div class="mobile-menu-inner">
-          <a class="nav-link" href="#about">About</a>
-          <a class="nav-link" href="#skills">Skills</a>
-          <a class="nav-link" href="#projects">Projects</a>
-          <a class="nav-link" href="#stats">Impact</a>
-          <a class="nav-link" href="#experience">Experience</a>
-          <a class="nav-link" href="#certifications">Certifications</a>
-          <a class="nav-link" href="#contact">Contact</a>
-        </div>
-      </div>
-    </header>
-
-    <main id="top">
-      <section class="hero-section">
-        <div class="hero-shell">
-          <div class="hero-copy reveal">
-            <p class="eyebrow"><span class="eyebrow-mark"></span> DATA SCIENCE / GENERATIVE AI</p>
-            <h1>Meesam <em>Raza</em></h1>
-            <p class="hero-lede">Data Scientist building predictive systems, intelligent applications, and useful interfaces from complex data.</p>
-            <div class="hero-actions">
-              <a href="#projects" class="button button-primary"><i data-lucide="arrow-down-right"></i> Explore work</a>
-              <a href="#contact" class="button button-secondary"><i data-lucide="mail"></i> Hire me</a>
-              <a href="Meesam_Raza_Resume.pdf" download="Meesam_Raza_Resume.pdf" class="button button-quiet"><i data-lucide="download"></i> Resume PDF</a>
-            </div>
-          </div>
-          <figure class="hero-portrait reveal reveal-delay-1">
-            <img src="profile.gif" alt="Meesam Raza in a professional portrait" />
-            <figcaption><span>PROFILE / 001</span><span>AVAILABLE FOR WORK</span></figcaption>
-          </figure>
-        </div>
-        <div class="hero-metrics" aria-label="Portfolio impact metrics">
-          <div class="metric"><strong><span data-count="10000">0</span>+</strong><span>Records Cleaned</span></div>
-          <div class="metric"><strong><span data-count="88">0</span>%</strong><span>Model Accuracy</span></div>
-          <div class="metric"><strong><span data-count="3">0</span>x</strong><span>Faster Reporting</span></div>
-          <div class="metric"><strong><span data-count="5">0</span>+</strong><span>AI Projects</span></div>
-        </div>
-        <div class="hero-footer">
-          <div class="social-links" aria-label="Social links">
-            <a href="https://github.com/meesam331" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
-            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
-            <a href="mailto:meesamraza331@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
-          </div>
-          <a class="scroll-cue" href="#about"><span>Scroll to explore</span><i data-lucide="arrow-down"></i></a>
-        </div>
-      </section>
-
-      <section id="about" class="section about-section">
-        <div class="content-shell about-grid">
-          <div class="section-intro reveal">
-            <p class="eyebrow">01 / ABOUT</p>
-            <h2>AI & data solutions that turn complexity into decisions</h2>
-          </div>
-          <div class="about-copy reveal reveal-delay-1">
-            <p class="body-large">Data Scientist and Generative AI Developer skilled in Python, Machine Learning, and LLMs. Experienced building predictive models, chatbots, and data pipelines with Scikit-learn and LangChain, turning raw data into actionable business insights.</p>
-            <div class="fact-grid">
-              <div class="fact"><span>Location</span><strong>Khairpur, Sindh, Pakistan</strong></div>
-              <div class="fact"><span>Focus</span><strong>ML, NLP, GenAI</strong></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="stats" class="signal-section">
-        <div class="content-shell signal-grid">
-          <article class="signal-card reveal"><span class="signal-label">CORE</span><strong>Python</strong><p>Data science, ML pipelines, experimentation and automation.</p></article>
-          <article class="signal-card reveal reveal-delay-1"><span class="signal-label">INTELLIGENT APPS</span><strong>LLMs</strong><p>Prompt engineering, retrieval workflows, and chatbot systems.</p></article>
-          <article class="signal-card reveal reveal-delay-2"><span class="signal-label">DELIVERY</span><strong>Deployment</strong><p>Streamlit, Flask, Docker, AWS and Railway-based app deployment.</p></article>
-        </div>
-      </section>
-
-      <section id="skills" class="section">
-        <div class="content-shell">
-          <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Technical Skills</h2></div>
-          <div class="skill-grid">
-            <article class="panel reveal"><h3>AI / Machine Learning</h3><div class="tag-list"><span>Python</span><span>Regression</span><span>Classification</span><span>Clustering</span><span>Random Forest</span><span>XGBoost</span><span>Neural Networks</span><span>PCA</span></div></article>
-            <article class="panel reveal reveal-delay-1"><h3>Generative AI & NLP</h3><div class="tag-list"><span>LLM Integration</span><span>Prompt Engineering</span><span>LangChain</span><span>OpenAI API</span><span>Chatbot Development</span><span>RAG Systems</span></div></article>
-            <article class="panel reveal reveal-delay-2"><h3>Programming & Data</h3><div class="tag-list"><span>Python</span><span>SQL</span><span>R</span><span>Java</span><span>Scikit-learn</span><span>Pandas</span><span>Seaborn</span><span>NumPy</span></div></article>
-            <article class="panel reveal reveal-delay-3"><h3>Tools & Deployment</h3><div class="tag-list"><span>Streamlit</span><span>Flask</span><span>Docker</span><span>Git</span><span>AWS</span><span>Railway</span><span>Power BI</span></div></article>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section project-section">
-        <div class="content-shell"><div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Ideas made visible.</h2></div><p class="projects-intro reveal">A few things I’ve built with data, machine learning, and AI. Each project preview is a custom illustration made for this portfolio—not a stock image or a claim to be a product screenshot.</p><div class="project-grid">
-          <article class="project-card project-card-live reveal"><img class="project-art" src="assets/climatwin-preview.svg" alt="Illustrated climate report with resilience score, weather trends and solar insights" /><div class="project-details"><div><span class="project-type">LIVE PROJECT / CLIMATE AI</span><h3>ClimaTwin AI</h3><p>Climate screening for Pakistani buildings, combining local weather and NASA climate data to surface risks, solar potential, and practical recommendations.</p><div class="mini-tags"><span>React</span><span>Flask</span><span>NASA POWER</span><span>Groq AI</span></div></div><div class="project-actions"><a class="button button-primary" href="https://climatwinai.vercel.app/" target="_blank" rel="noreferrer">Open Live App <i data-lucide="arrow-up-right"></i></a><a class="button button-secondary" href="https://github.com/meesam331/ClimaTwinAI" target="_blank" rel="noreferrer">View Source <i data-lucide="github"></i></a></div></div></article>
-          <article class="project-card reveal reveal-delay-1"><img class="project-art" src="assets/sales-signal-preview.svg" alt="Illustrated Sales Signal forecast chart and advertising input dashboard" /><div><span class="project-type amber-text">ML / FLASK</span><h3>Sales Signal</h3><p>A lightweight sales forecasting API that turns three advertising inputs into an explainable prediction.</p></div><div class="project-card-footer"><div class="mini-tags"><span>Python</span><span>Flask</span><span>Regression</span></div><a href="https://github.com/meesam331/sales_prediction_app" target="_blank" rel="noreferrer">View source <i data-lucide="github"></i></a></div></article>
-          <article class="project-card reveal reveal-delay-2"><img class="project-art" src="assets/air-quality-preview.svg" alt="Illustrated air quality monitoring dashboard with a local AQI reading and trend chart" /><div><span class="project-type mint-text">AI / ML</span><h3>Air Quality Index Prediction</h3><p>A predictive AQI regression model built with Random Forest and XGBoost for local environmental analysis.</p></div><div class="project-card-footer"><div class="mini-tags"><span>Python</span><span>Streamlit</span><span>XGBoost</span></div><a href="https://github.com/meesam331" target="_blank" rel="noreferrer">View profile <i data-lucide="arrow-up-right"></i></a></div></article>
-          <article class="project-card reveal reveal-delay-1"><img class="project-art" src="assets/stock-forecast-preview.svg" alt="Illustrated next-day stock forecast with an upward price trend and model metrics" /><div><span class="project-type mint-text">FORECASTING</span><h3>Next-Day Stock Price Prediction</h3><p>A time-series regression model for daily market forecasts, evaluated using RMSE and MAE.</p></div><div class="project-card-footer"><div class="mini-tags"><span>Python</span><span>Time-Series</span><span>Scikit-learn</span></div><a href="https://github.com/meesam331" target="_blank" rel="noreferrer">View profile <i data-lucide="arrow-up-right"></i></a></div></article>
-          <article class="project-card reveal reveal-delay-2"><img class="project-art" src="assets/unemployment-preview.svg" alt="Illustrated Pakistan economic data visualization with a regional heatmap and trend line" /><div><span class="project-type mint-text">ANALYTICS</span><h3>Unemployment in Pakistan</h3><p>Two decades of regional macroeconomic trends explored through data analysis and visualizations.</p></div><div class="project-card-footer"><div class="mini-tags"><span>Data Analytics</span><span>Pandas</span><span>Seaborn</span></div><a href="https://github.com/meesam331" target="_blank" rel="noreferrer">View profile <i data-lucide="arrow-up-right"></i></a></div></article>
-        </div></div>
-      </section>
-
-      <section id="experience" class="section experience-section"><div class="content-shell"><div class="section-heading reveal"><p class="eyebrow">04 / EXPERIENCE</p><h2>Work Experience</h2></div><div class="timeline">
-        <article class="timeline-item reveal"><span class="timeline-dot"></span><p class="timeline-role">Data Science Intern</p><p class="timeline-company">Data Zenix Company (Remote)</p><ul><li>Cleaned and preprocessed 10,000+ record datasets, reducing missing data by 20% using KNN and mean/median imputation.</li><li>Automated reports and visualizations in Python, Pandas, and Seaborn, improving delivery speed by 3x.</li></ul></article>
-        <article class="timeline-item reveal reveal-delay-1"><span class="timeline-dot"></span><p class="timeline-role">AI & Machine Learning Intern</p><p class="timeline-company">DevelopersHub Corporation (Remote)</p><ul><li>Built classification models (Logistic Regression, Random Forest, Gradient Boosting) achieving 88% accuracy via GridSearchCV tuning.</li><li>Applied PCA and correlation analysis for feature selection, improving model performance and interpretability.</li></ul></article>
-        <article class="timeline-item reveal reveal-delay-2"><span class="timeline-dot"></span><p class="timeline-role">GenAI Consulting Virtual Intern</p><p class="timeline-company">BCG Simulation (Remote)</p><ul><li>Built a prototype chatbot using LangChain and OpenAI API to answer financial queries from 10-K report data.</li><li>Applied prompt engineering to improve response accuracy and relevance.</li></ul></article>
-        <article class="timeline-item timeline-item-featured reveal reveal-delay-3"><span class="timeline-dot timeline-dot-featured"></span><div class="timeline-badge">NEW</div><p class="timeline-role">Data Sciences Virtual Intern</p><p class="timeline-company">10 Pearls &mdash; Shine Virtual Internship Program 2026 (Remote)</p><p class="timeline-duration"><i data-lucide="calendar"></i> Aug 2026 &ndash; Oct 2026 &middot; 2 months</p><ul><li>Completed the 10 Pearls Shine Virtual Internship Program 2026 in the domain of Data Sciences, demonstrating dedication and commitment to excellence throughout the program.</li><li>Applied data science concepts and best practices in a professional virtual environment under industry mentorship.</li></ul><p class="timeline-award"><i data-lucide="award"></i> Certificate awarded by Maheen Sumera Alavi, Director Talent Strategy &amp; Mobilization</p></article>
-      </div></div></section>
-
-      <section id="certifications" class="section certification-section"><div class="content-shell"><div class="section-heading reveal"><p class="eyebrow">05 / CERTIFICATIONS</p><h2>Certifications</h2></div><div class="certification-grid">
-        <article class="certification-card reveal"><div class="certification-meta"><span>Google / Coursera · Professional Certificate</span><time datetime="2026-02-04">Feb 4, 2026</time></div><h3>Google Advanced Data Analytics</h3><p>Seven courses covering data science foundations, statistics, regression, machine learning, and a capstone.</p><a href="https://coursera.org/verify/professional-cert/JH9ZAPYPNJ9P" target="_blank" rel="noreferrer">Verify certificate <i data-lucide="external-link"></i></a></article>
-        <article class="certification-card reveal reveal-delay-1"><div class="certification-meta"><span>Google / Coursera · Professional Certificate</span><time datetime="2026-01-06">Jan 6, 2026</time></div><h3>Google IT Automation with Python</h3><p>Python, Git and GitHub, troubleshooting, configuration management, cloud, and IT automation.</p><a href="https://coursera.org/verify/professional-cert/GPGVGP12GK69" target="_blank" rel="noreferrer">Verify certificate <i data-lucide="external-link"></i></a></article>
-        <article class="certification-card reveal reveal-delay-2"><div class="certification-meta"><span>Government of Sindh · PITP</span></div><h3>Certified Python Developer</h3><p>Two months of hands-on training at IBA IET Khairpur Campus under the Peoples Information Technology Program.</p><a href="https://verifypitp.netlify.app/certificate/331117" target="_blank" rel="noreferrer">Verify certificate <i data-lucide="external-link"></i></a></article>
-        <article class="certification-card reveal reveal-delay-3"><div class="certification-meta"><span>Microsoft</span></div><h3>Introduction to Machine Learning</h3><p>Certificate in machine learning fundamentals.</p></article>
-        <article class="certification-card reveal"><div class="certification-meta"><span>Google / Coursera · Specialization</span><time datetime="2025-09-29">Sep 29, 2025</time></div><h3>Google Prompting Essentials</h3><p>Four courses in prompt design for work, data analysis, presentations, and creative collaboration.</p><a href="https://coursera.org/verify/specialization/SE6J2AW8G7SS" target="_blank" rel="noreferrer">Verify certificate <i data-lucide="external-link"></i></a></article>
-        <article class="certification-card reveal reveal-delay-1"><div class="certification-meta"><span>HP LIFE</span></div><h3>Data Science and Analytics</h3><p>Certificate in data science and analytics.</p></article>
-        <article class="certification-card reveal reveal-delay-2"><div class="certification-meta"><span>Google / Coursera</span></div><h3>Foundations of Business Intelligence</h3><p>Foundational coursework in business intelligence.</p></article>
-        <article class="certification-card certification-card-featured reveal reveal-delay-3"><div class="certification-badge-wrap"><span class="certification-featured-badge">NEW</span></div><div class="certification-meta"><span>10 Pearls &mdash; Shine Virtual Internship Program</span><time datetime="2026-10">Oct 2026</time></div><h3>Data Sciences Virtual Internship</h3><p>Successfully completed the 10 Pearls Shine Virtual Internship Program 2026 in the domain of Data Sciences. Recognised for dedication and commitment to excellence throughout the program.</p><div class="cert-issuer-row"><i data-lucide="award"></i><span>Awarded by Maheen Sumera Alavi, Director Talent Strategy &amp; Mobilization</span></div></article>
-      </div></div></section>
-
-      <section id="contact" class="section contact-section"><div class="content-shell"><div class="section-heading reveal"><p class="eyebrow">06 / CONTACT</p><h2>Get In Touch</h2></div><div class="contact-grid">
-        <div class="contact-copy panel reveal"><h3>Let's build something together</h3><p>I am actively seeking AI/ML Engineer opportunities. Feel free to reach out via email or direct message.</p><div class="contact-links"><a href="mailto:meesamraza331@gmail.com"><i data-lucide="mail"></i> meesamraza331@gmail.com</a><a href="https://github.com/meesam331" target="_blank" rel="noreferrer"><i data-lucide="code-2"></i> GitHub</a><a href="https://www.linkedin.com" target="_blank" rel="noreferrer"><i data-lucide="briefcase-business"></i> LinkedIn</a></div></div>
-        <form id="contact-form" class="contact-form panel reveal reveal-delay-1"><label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Your Name" required /><label for="email">Your Email</label><input id="email" name="email" type="email" placeholder="Your Email" required /><label for="message">Your Message</label><textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea><button type="submit" class="button button-primary">Send Message <i data-lucide="send"></i></button><div id="toast" class="toast hidden">Message sent successfully!</div></form>
-      </div></div></section>
-    </main>
-
-    <footer><div class="content-shell">© <span id="year"></span> Meesam Raza. Built with HTML, CSS & JS.</div></footer>
-    <button type="button" id="floating-sound-control" data-floating-sound-control data-no-click-sound="true" aria-label="Turn sound off" aria-pressed="true" title="Sound on, click to mute" class="audio-control"><i data-lucide="volume-2"></i></button>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

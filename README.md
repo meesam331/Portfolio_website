@@ -1,95 +1,77 @@
-# Meesam Raza | Data Science & Generative AI Portfolio
+# Meesam Raza
 
-<div align="center">
+**Data Scientist · Generative AI Developer**<br>
+Khairpur, Sindh, Pakistan · [Email](mailto:meesamraza331@gmail.com) · [GitHub](https://github.com/meesam331) · [LinkedIn](https://www.linkedin.com/in/meesam-raza-295701354/)
 
-![Portfolio preview](profile.gif)
+I build predictive models, RAG systems, and agentic workflows, then deploy them as useful applications. I care about data quality, model evaluation, and making technical work practical.
 
-### Building useful intelligence from complex data.
+## Selected impact
 
-Data Scientist · Machine Learning Engineer · Generative AI Developer
+- Cleaned and preprocessed **10,000+ records**.
+- Reduced missing data by **20%** using KNN and mean/median imputation.
+- Helped deliver automated reports **3× faster**.
+- Built classification models reaching **88% accuracy**.
 
-[Live portfolio](https://portfolio-website-delta-amber-62.vercel.app/) · [Email Meesam](mailto:meesamraza331@gmail.com)
+## Selected projects
 
-</div>
+- **[ClimaTwin AI](https://climatwinai.vercel.app/)** — Climate screening for Pakistani buildings using Open-Meteo, NASA POWER, and Groq AI. [Source](https://github.com/meesam331/ClimaTwinAI)
+- **Financial Query Chatbot** — A LangChain and OpenAI prototype for querying 10-K annual reports.
+- **Sales Signal** — Flask API that predicts product sales from advertising budgets. [Source](https://github.com/meesam331/sales_prediction_app)
+- **Air Quality Index Prediction** — Random Forest and XGBoost analysis for Khairpur.
+- **Stock Price Prediction** — Time-series regression evaluated with RMSE and MAE.
+- **Unemployment in Pakistan** — Regional employment analysis from 2000–2023. [Source](https://github.com/meesam331/-unemployment-in-_Pakistan-from-2000-2023)
+- **Car Price Prediction** — Regression with scikit-learn.
+- **Email Spam Detection** — NLP and classification project.
 
-## About
+## Experience
 
-This is the personal portfolio of **Meesam Raza**, focused on practical machine learning, generative AI, and data products. The site presents selected work, technical strengths, professional experience, and ways to connect in a responsive single-page experience.
+- **Data Science Virtual Intern** — 10 Pearls, Shine Virtual Internship Program (2026)
+- **Data Science Intern** — Data Zenix Company
+- **AI and Machine Learning Intern** — DevelopersHub Corporation
+- **GenAI Consulting Virtual Intern** — BCG Simulation
 
-The visual language pairs precise typography with a violet, coral, and lilac palette, soft animated color, and responsive project cards. Custom project illustrations are original portfolio artwork—not stock photos or claimed product screenshots.
+## Education and certifications
 
-## What is inside
+**B.S. Computer Science**, Benazir Bhutto Shaheed University of Technology and Skill Development — expected 2027.
 
-- Professional hero with local animated portrait asset (`profile.gif`)
-- About section with location and focus areas
-- Technical skills across ML, NLP, GenAI, data, and deployment
-- ClimaTwin AI climate-screening app as the portfolio's only live project
-- Source-only showcases for Sales Signal and Air Quality Index Prediction
-- Custom visual illustrations for climate screening, sales prediction, AQI, forecasting, and analytics projects
-- Project cards for forecasting and analytics work
-- Experience timeline and measurable impact
-- Contact form with success feedback
-- Responsive desktop and mobile layouts
-- Accessible floating sound control with mute state and subtle UI tones
+Google Advanced Data Analytics · Google IT Automation with Python · Google Prompting Essentials · Certified Python Developer (Government of Sindh, PITP) · Introduction to Machine Learning (Microsoft) · Foundations of Business Intelligence (Google) · Data Science and Analytics (HP LIFE)
 
-## Selected work
+## Core toolkit
 
-| Project | Focus | Stack |
-| --- | --- | --- |
-| [ClimaTwin AI](https://climatwinai.vercel.app/) · [Source](https://github.com/meesam331/ClimaTwinAI) | Climate screening for Pakistani buildings | React, Flask, NASA POWER, Groq |
-| [Sales Signal](https://github.com/meesam331/sales_prediction_app) | Explainable advertising-to-sales prediction | Flask, Regression, JSON API |
-| Air Quality Index Prediction | Environmental regression and inference showcase | Streamlit, XGBoost, Random Forest |
-| Next-Day Stock Price Prediction | Time-series forecasting evaluated with RMSE and MAE | Python, Scikit-learn |
-| Unemployment in Pakistan | Regional macroeconomic trend analysis | Pandas, Seaborn, Data Analytics |
+**Languages and data:** Python, SQL, R, Java, Pandas, NumPy, PostgreSQL, MySQL<br>
+**ML and AI:** scikit-learn, Random Forest, XGBoost, regression, classification, LangChain, RAG, OpenAI API, Groq, CrewAI<br>
+**Deployment and BI:** Streamlit, Flask, Docker, AWS, Railway, Git, Power BI
 
-ClimaTwin AI is the only project linked as a live app. Other portfolio projects are presented as source links or showcases, not live deployments.
+## Portfolio website
 
-## Built with
+This responsive portfolio is built with **React, Vite, and Framer Motion**. It features the supplied profile photo, project filters, animated sections, locally rendered project artwork, experience, skills, certifications, and direct GitHub and LinkedIn links.
 
-`HTML5` `CSS3` `JavaScript` `Tailwind CSS CDN` `Lucide Icons` `Google Fonts`
-
-The project is intentionally framework-free so it stays fast, portable, and easy to deploy on any static host.
-
-## Run locally
+### Run locally
 
 ```bash
-git clone <your-repository-url>
-cd Portfolio
-python -m http.server 8000
+npm install
+npm run dev
 ```
 
-Open [http://localhost:8000](http://localhost:8000) in your browser.
+Open the local URL printed by Vite (usually http://localhost:5173).
 
-## Project structure
+### Build and preview
 
-```text
-Portfolio/
-├── index.html      # Page structure and portfolio content
-├── styles.css      # Visual system, responsive layout, and hero treatment
-├── script.js       # Navigation, counters, sound control, and interactions
-├── profile.gif     # Local animated profile portrait
-├── assets/         # Original project illustrations used in project cards
-└── README.md       # Project documentation
+```bash
+npm run build
+npm run preview
 ```
 
-## Deployment
+### Deploy to Vercel
 
-Because this is a static site, it can be deployed directly to:
+Import the repository into Vercel. Vercel detects Vite automatically; `npm run build` outputs
+the production site to `dist`. The root `vercel.json` adds the SPA fallback so direct routes and
+refreshes serve the React entry point.
 
-- Vercel
-- Netlify
-- GitHub Pages
-- Firebase Hosting
+## Résumé
 
-No build step or environment variables are required.
+The résumé is served from `public/Meesam_Raza_Resume.pdf` and linked as a direct download.
 
-## Contact
+## Updating portfolio content
 
-For AI/ML opportunities, collaboration, or project conversations:
-
-- Email: [meesamraza331@gmail.com](mailto:meesamraza331@gmail.com)
-- GitHub: [github.com/meesam331](https://github.com/meesam331)
-
-## License
-
-Personal portfolio project. Content and profile imagery belong to Meesam Raza.
+Profile details, projects, experience, education, skills, and certifications are in [`src/data/portfolio.js`](./src/data/portfolio.js).
